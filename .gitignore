@@ -1,0 +1,5 @@
+﻿__pycache__/
+*.py[cod]
+location_history.jsonl
+location_history.csv
+map.html
